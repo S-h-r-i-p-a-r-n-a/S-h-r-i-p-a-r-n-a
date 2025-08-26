@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 Hello, world! I’m Shriparna Prasad, a 2nd-year undergraduate at Guru Nanak Institute of Technology with a deep-rooted passion for coding and web development!<br>🌟 I'm always on the lookout for new challenges that push my limits and help me learn.<br>💻 Whether it's building intuitive web apps or exploring innovative solutions, I’m dedicated to turning ideas into reality.<br>🎯: Currently focused on honing my skills, collaborating with like-minded developers, and diving into projects that make a difference.<br>🚀 My future goals mainly include to contribute to open-source, expand my tech stack, and build projects that positively impact people’s lives.
+👋 Hello, world! I’m Shriparna Prasad, a 3rd-year undergraduate at Guru Nanak Institute of Technology with a deep-rooted passion for coding and web development!<br>🌟 I'm always on the lookout for new challenges that push my limits and help me learn.<br>💻 Whether it's building intuitive web apps or exploring innovative solutions, I’m dedicated to turning ideas into reality.<br>🎯: Currently focused on honing my skills, collaborating with like-minded developers, and diving into projects that make a difference.<br>🚀 My future goals mainly include to contribute to open-source, expand my tech stack, and build projects that positively impact people’s lives.
 
 
 ## 🌐 Socials:
