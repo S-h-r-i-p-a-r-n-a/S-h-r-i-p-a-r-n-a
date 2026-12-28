@@ -1,5 +1,14 @@
-# 💫 About Me:
-👋 Hello, world! I’m Shriparna Prasad, a 3rd-year undergraduate at Guru Nanak Institute of Technology with a deep-rooted passion for coding and web development!<br>🌟 I'm always on the lookout for new challenges that push my limits and help me learn.<br>💻 Whether it's building intuitive web apps or exploring innovative solutions, I’m dedicated to turning ideas into reality.<br>🎯: Currently focused on honing my skills, collaborating with like-minded developers, and diving into projects that make a difference.<br>🚀 My future goals mainly include to contribute to open-source, expand my tech stack, and build projects that positively impact people’s lives.
+## About Me
+
+→ Hi, I'm **Shriparna Prasad**, an Information Technology undergraduate at **Guru Nanak Institute of Technology, Kolkata**, passionate about building practical applications at the intersection of **AI and Web Development**.
+
+→ I enjoy turning ideas into real-world projects, combining modern web technologies with AI-powered solutions to solve meaningful problems.
+
+→ Currently exploring **AI/ML, Computer Vision, and intelligent application development** while strengthening my skills in Python, Java, React, Next.js, and FastAPI.
+
+→ I've participated in multiple hackathons, contributed to open-source initiatives, and enjoy collaborating with fellow developers to experiment, build, and learn.
+
+→ Always curious, always building — working towards creating technology that makes a meaningful difference.
 
 
 ## 🌐 Socials:
